@@ -50,4 +50,4 @@ SketchUp 2021 tested (Windows). The weld fallback requires SketchUp 2020.1 or la
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).

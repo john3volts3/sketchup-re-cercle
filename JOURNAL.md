@@ -48,3 +48,10 @@
   - `FSD.md` — état de validation.
   - Syntaxe Ruby vérifiée, `build/re_cercle.rbz` reconstruit, fichiers déjà copiés dans Plugins SketchUp 2021, commit + push.
 - Release GitHub **v2.0.0** créée (2026-10-11) : tag `v2.0.0` sur `main`, `re_cercle.rbz` attaché, notes reprises du CHANGELOG.
+
+## Session du 2026-12-18 — Licence MIT
+
+Le dépôt public n'avait pas de fichier de licence (donc « tous droits réservés » par défaut).
+
+- `LICENSE` (nouveau) : texte MIT, `Copyright (c) 2026 john3volts3` (même texte que les autres dépôts).
+- `README.md` / `README.fr.md` : section « License » / « Licence » avec lien vers `LICENSE`.

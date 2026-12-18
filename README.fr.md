@@ -55,4 +55,4 @@ Testé sur SketchUp 2021 (Windows). La soudure de secours nécessite SketchUp 20
 
 ## Licence
 
-MIT
+MIT — voir [LICENSE](LICENSE).
